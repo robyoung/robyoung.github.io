@@ -2,7 +2,7 @@
 <opml version="2.0">
 <head>
   <title>Links</title>
-  <dateCreated>Thu, 24 Dec 2026 11:27:44 +0000</dateCreated>
+  <dateCreated>Thu, 24 Dec 2026 13:09:02 +0000</dateCreated>
 </head>
 <body>
   <outline text="Programming">
@@ -11,6 +11,7 @@
     <outline type="rss" text="Spritely" xmlUrl="https://spritely.institute/feed.xml" htmlUrl="https://spritely.institute"/>
     <outline type="rss" text="Baby steps" xmlUrl="https://smallcultfollowing.com/babysteps//index.xml" htmlUrl="https://smallcultfollowing.com/babysteps"/>
     <outline type="rss" text="Matklad" xmlUrl="https://matklad.github.io/feed.xml" htmlUrl="https://matklad.github.io"/>
+    <outline type="rss" text="Napping to heavy metal" xmlUrl="https://nappingtoheavymetal.com/index.xml" htmlUrl="https://nappingtoheavymetal.com/"/>
   </outline>
   <outline text="Newcastle">
     <outline type="rss" text="Stephanie Fox" xmlUrl="https://www.stephaniefox.co.uk/feed/" htmlUrl="https://www.stephaniefox.co.uk"/>
