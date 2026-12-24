@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head>
+  <title>Links</title>
+  <dateCreated>Thu, 24 Dec 2026 11:27:44 +0000</dateCreated>
+</head>
+<body>
+  <outline text="Programming">
+    <outline type="rss" text="Rust Blog" xmlUrl="https://blog.rust-lang.org/feed.xml" htmlUrl="https://blog.rust-lang.org"/>
+    <outline type="rss" text="Seanmonstar" xmlUrl="https://seanmonstar.com/blog/rss" htmlUrl="https://seanmonstar.com/blog/"/>
+    <outline type="rss" text="Spritely" xmlUrl="https://spritely.institute/feed.xml" htmlUrl="https://spritely.institute"/>
+    <outline type="rss" text="Baby steps" xmlUrl="https://smallcultfollowing.com/babysteps//index.xml" htmlUrl="https://smallcultfollowing.com/babysteps"/>
+    <outline type="rss" text="Matklad" xmlUrl="https://matklad.github.io/feed.xml" htmlUrl="https://matklad.github.io"/>
+  </outline>
+  <outline text="Newcastle">
+    <outline type="rss" text="Stephanie Fox" xmlUrl="https://www.stephaniefox.co.uk/feed/" htmlUrl="https://www.stephaniefox.co.uk"/>
+    <outline type="rss" text="England&#39;s North East" xmlUrl="https://englandsnortheast.co.uk/feed/" htmlUrl="https://englandsnortheast.co.uk"/>
+    <outline type="rss" text="Newcastle sparkles" xmlUrl="https://newcastlesparkles.co.uk/feed/" htmlUrl="https://newcastlesparkles.co.uk"/>
+  </outline>
+</body>
+</opml>
