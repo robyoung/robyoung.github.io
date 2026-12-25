@@ -2,7 +2,7 @@
 <opml version="2.0">
 <head>
   <title>Links</title>
-  <dateCreated>Fri, 25 Dec 2026 14:19:21 +0000</dateCreated>
+  <dateCreated>Fri, 25 Dec 2026 14:44:41 +0000</dateCreated>
 </head>
 <body>
   <outline text="Programming">
@@ -21,6 +21,7 @@
   <outline text="Releases">
     <outline type="rss" text="https://tailscale.com/security-bulletins/index.xml" xmlUrl="https://tailscale.com/security-bulletins/index.xml"/>
     <outline type="rss" text="Synology security" xmlUrl="https://www.synology.com/api/rssfeed/security/en-uk"/>
+    <outline type="rss" text="Immich" xmlUrl="https://github.com/immich-app/immich/releases.atom"/>
   </outline>
 </body>
 </opml>
